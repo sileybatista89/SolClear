@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #0b0c0e;
+  --surface: #131518;
+  --surface-hover: #191c21;
+  --border: #23262c;
+  --ink: #f5f6f8;
+  --ink-muted: #8a8f98;
+}
+
+html {
+  background-color: var(--canvas);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  caret-color: #ffffff;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Infinite live market tape */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 42s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Crisp linear loading sweep */
+@keyframes scanBeam {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(340%);
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Apple-style minimalist range slider */
+input[type="range"].sol-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 9999px;
+  background: #272b33;
+  outline: none;
+}
+
+input[type="range"].sol-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #0b0c0e;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.14s ease;
+}
+
+input[type="range"].sol-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0c0e;
+}
+::-webkit-scrollbar-thumb {
+  background: #262930;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3f4a;
+}
+
+/* Clean Phantom/Linear style Wallet Button */
+.wallet-adapter-button {
+  background-color: #191c21 !important;
+  color: #f5f6f8 !important;
+  border: 1px solid #2b2f37 !important;
+  border-radius: 8px !important;
+  height: 36px !important;
+  padding: 0 14px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  font-family: "DM Sans", system-ui, sans-serif !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+.wallet-adapter-button:hover {
+  background-color: #22262d !important;
+  border-color: #3e4450 !important;
+}
