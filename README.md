@@ -77,6 +77,19 @@ All market data surfaces visible CoinGecko API attribution.
 
 ---
 
+## Screenshots
+
+### 1. Live Token Safety Check & Interactive 7-Day Chart
+![Vero Token Safety Dashboard](docs/screenshots/01-token-safety-dashboard.png)
+
+### 2. Real-Time Swap Impact Simulator, On-Chain Authority Audit & DEX Order Flow
+![Vero Swap Impact Simulator and Pools](docs/screenshots/02-swap-simulator-and-pools.png)
+
+### 3. Solana Wallet Health & Illiquid Dust Detector
+![Vero Wallet Health Audit](docs/screenshots/03-wallet-health-audit.png)
+
+---
+
 ## Attribution
 
 Market prices, DEX pool liquidity, buy/sell counts, and 7-day OHLCV charts are powered by the [CoinGecko API](https://www.coingecko.com/en/api).
