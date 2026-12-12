@@ -2,6 +2,9 @@
 
 **Plain-English Pre-Swap Token Safety & Wallet Health Check on Solana.**
 
+**Live App:** https://vero-solana.netlify.app  
+**Live Solana Action (Blink) Endpoint:** `https://vero-solana.netlify.app/api/actions/check/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`
+
 Built for the **Long Tail Hackathon (Consumer Apps with CoinGecko Data)**.
 
 Vero translates complex Solana on-chain permissions and live CoinGecko DEX liquidity data into a 5-second traffic-light safety verdict (`SAFE TO TRADE`, `PROCEED WITH CAUTION`, or `HIGH RISK`) that someone completely new to crypto can understand without help.
