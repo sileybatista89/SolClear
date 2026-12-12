@@ -3,6 +3,7 @@
 **Plain-English Pre-Swap Token Safety & Wallet Health Check on Solana.**
 
 **Live App:** https://vero-solana.netlify.app  
+**Demo Video (4K 60fps):** https://youtu.be/N_kbSSiYdU8  
 **Live Solana Action (Blink) Endpoint:** `https://vero-solana.netlify.app/api/actions/check/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`
 
 Built for the **Long Tail Hackathon (Consumer Apps with CoinGecko Data)**.
